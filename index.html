@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To Do page</title>
+    <style>
+        .todo {
+            margin-left: 30px;
+            margin-top: 20px;
+            padding: 10px;
+            color: rgb(15, 7, 78);
+        }
+        .todo:hover {
+            transform: scale(1.05);
+            background-color: #fff;
+            cursor: pointer;
+            user-select: none;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            height: 100vh;
+            display: flex;
+            margin-top: 50vh;
+            justify-content: center;
+            background: conic-gradient(rgb(255, 147, 241), rgb(247, 0, 255), rgb(246, 94, 200));
+            overflow: hidden;
+        }
+        div {
+            margin-top: -50vh;
+        }
+        input {
+            padding: 10px;
+            font-size: 16px;
+            border: none;
+            border-radius: 5px;
+            outline: none;
+        }
+        button {
+            padding: 10px 15px;
+            font-size: 16px;
+            border: none;
+            border-radius: 5px;
+            background-color: rgb(99, 174, 249);
+            color: white;
+            cursor: pointer;
+            margin-left: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <div>
+
+
+        <input type="text" id="myInput" placeholder="write next task here...">
+        <button id="btn">Submit</button>
+
+
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
